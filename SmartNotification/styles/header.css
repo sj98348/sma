@@ -1,0 +1,89 @@
+/* =========================================================
+   HEADER STYLES - COMMON FOR ALL TABS
+========================================================= */
+
+.pcf-header {
+  background: #a52a2a;
+  color: #ffffff;
+  height: 86px;
+  min-height: 86px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.pcf-header-content {
+  width: 100%;
+  text-align: center;
+  padding: 0 72px;
+  box-sizing: border-box;
+}
+
+.pcf-header-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pcf-header-subtitle {
+  font-size: 12px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.pcf-header-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.pcf-header-button.back {
+  left: 12px;
+  font-size: 24px;
+}
+
+.pcf-header-button.home {
+  right: 12px;
+}
+
+.pcf-header-button.attach {
+  right: 62px;
+}
+
+.pcf-header-button svg {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .pcf-header {
+    height: 82px;
+    min-height: 82px;
+  }
+
+  .pcf-header-content {
+    padding: 0 60px;
+  }
+
+  .pcf-header-title {
+    font-size: 19px;
+  }
+
+  .pcf-header-subtitle {
+    font-size: 11px;
+  }
+}
+

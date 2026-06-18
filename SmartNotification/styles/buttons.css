@@ -1,0 +1,27 @@
+/* buttons.css - shared button helpers */
+.pcf-button-full {
+  width: 100%;
+}
+
+.pcf-button-green,
+.primary-button {
+  background: #315f32 !important;
+  border-color: #315f32 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.pcf-button-disabled {
+  background: #d0d0d0 !important;
+  border-color: #d0d0d0 !important;
+  color: #ffffff !important;
+}
+
+.pcf-action-footer {
+  flex-shrink: 0;
+  background: #ffffff;
+  padding: 10px 0;
+  text-align: center;
+  border-top: 1px solid #dddddd;
+  z-index: 20;
+}

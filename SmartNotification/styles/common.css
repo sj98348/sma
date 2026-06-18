@@ -1,0 +1,16 @@
+@import "./layout.css";
+@import "./header.css";
+@import "./buttons.css";
+@import "./forms.css";
+@import "./maps.css";
+@import "./tabs.css";
+@import "./responsive.css";
+
+/* common.css - single global CSS entry imported from App.tsx */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}

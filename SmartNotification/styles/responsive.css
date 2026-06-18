@@ -1,0 +1,30 @@
+/* responsive.css - mobile/tablet/desktop tweaks */
+@media (max-width: 600px) {
+  .pcf-header,
+  .header {
+    min-height: 72px;
+    height: 72px;
+  }
+
+  .pcf-header-title,
+  .header-title {
+    font-size: 20px;
+  }
+
+  .pcf-content,
+  .content {
+    padding: 10px;
+  }
+
+  .pcf-map-container {
+    height: 38vh;
+    min-height: 240px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .pcf-content,
+  .content {
+    padding: 14px;
+  }
+}

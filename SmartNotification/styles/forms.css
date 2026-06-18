@@ -1,0 +1,59 @@
+/* forms.css - shared form/list/detail styles */
+.pcf-user-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pcf-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid #a52a2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pcf-list-row,
+.list-row {
+  border: 1px solid #d9d9d9;
+  background: #f7f7f7;
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.pcf-list-row-selected {
+  border: 2px solid #0078d4;
+  background: #eef6ff;
+}
+
+.pcf-detail-row,
+.detail-row {
+  display: flex;
+  min-height: 48px;
+  border: 1px solid #d9d9d9;
+  margin-bottom: 6px;
+  background: #f7f7f7;
+}
+
+.pcf-detail-label,
+.detail-label {
+  width: 45%;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.pcf-detail-value,
+.detail-value {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+  text-align: right;
+  box-sizing: border-box;
+}
